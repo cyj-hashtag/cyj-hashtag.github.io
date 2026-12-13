@@ -8,3 +8,4 @@ output
 wrangler.jsonc
 cloudflare-worker.mjs
 DEPLOYMENT.md
+tools

@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="en" data-language="en" data-theme="dark">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#000000">
-    <title data-title-en="Work | cyj-hashtag" data-title-zh="作品 | cyj-hashtag">Work | cyj-hashtag</title>
-    <link rel="icon" href="data:,">
-    <link rel="preload" href="assets/fonts/jost-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-    <script src="site.js?v=20261013-underline-stable"></script>
-  <link rel="stylesheet" href="styles.css?v=20261013-underline-stable">
-  </head>
-  <body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Work by cyj-hashtag: indie games, small websites and open-source contributions." data-description-en="Work by cyj-hashtag: indie games, small websites and open-source contributions." data-description-zh="cyj-hashtag 的作品：独立游戏、小网站与开源贡献。">
+  <title data-title-en="Work | cyj-hashtag" data-title-zh="作品 | cyj-hashtag">Work | cyj-hashtag</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/jost-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="site.js?v=20261214-refresh"></script>
+  <link rel="stylesheet" href="styles.css?v=20261214-refresh">
+</head>
+<body class="reading-page">
   <div class="site-controls" role="group" aria-label="Appearance and language" data-label-en="Appearance and language" data-label-zh="外观与语言" hidden>
     <button class="site-control theme-toggle" type="button" data-theme-toggle aria-label="Switch to day mode" aria-pressed="true">
       <span class="theme-mark" aria-hidden="true"></span><span class="theme-name">Night</span>
@@ -20,11 +21,38 @@
       <span class="locale-track"><span class="locale-option" data-locale-option="zh" lang="zh-CN">中</span><span class="locale-slash" aria-hidden="true">/</span><span class="locale-option" data-locale-option="en" lang="en">EN</span></span>
     </button>
   </div>
-    <main class="page placeholder" aria-labelledby="page-title">
-      <h1 id="page-title"><span data-language-content="en" lang="en">Work</span><span data-language-content="zh" lang="zh-CN">作品</span></h1>
-      <p class="placeholder-message"><a href="partition-quiz/"><span data-language-content="en" lang="en">Partition Quiz · Quiz relay for two or three players</span><span data-language-content="zh" lang="zh-CN">接谜 · 两人或三人的答题接力游戏</span></a></p>
-      <p class="placeholder-message"><a href="korean/"><span data-language-content="en" lang="en">Korean Study · Fifty new words a day</span><span data-language-content="zh" lang="zh-CN">韩语学习 · 每天50个新词</span></a></p>
-      <a class="back-link" href="index.html"><span data-language-content="en" lang="en">Home</span><span data-language-content="zh" lang="zh-CN">主页</span></a>
-    </main>
-  </body>
+  <main class="page collection" aria-labelledby="page-title">
+    <h1 id="page-title"><span data-language-content="en" lang="en">Work</span><span data-language-content="zh" lang="zh-CN">作品</span></h1>
+    <p class="intro"><span data-language-content="en" lang="en">Indie games, small websites and open-source contributions.</span><span data-language-content="zh" lang="zh-CN">独立游戏、小网站与开源贡献。</span></p>
+
+    <section aria-labelledby="games">
+      <h2 class="section-label" id="games"><span data-language-content="en" lang="en">Indie games</span><span data-language-content="zh" lang="zh-CN">独立游戏</span></h2>
+      <ul class="page-list collection-list" role="list">
+        <li><a href="work/idle-platformer.html">Idle Platformer<small><span data-language-content="en" lang="en">A minimalist idle platformer, in development.</span><span data-language-content="zh" lang="zh-CN">极简的放置类平台跳跃游戏，正在开发。</span></small></a></li>
+        <li><a href="partition-quiz/"><span data-language-content="en" lang="en">Partition Quiz</span><span data-language-content="zh" lang="zh-CN">接谜</span><small><span data-language-content="en" lang="en">A quiz relay for two or three players, each seeing only part of the question. Plays in the browser.</span><span data-language-content="zh" lang="zh-CN">两人或三人的答题接力，每人只看到题目的一段。打开网页就能玩。</span></small></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="websites">
+      <h2 class="section-label" id="websites"><span data-language-content="en" lang="en">Websites &amp; tools</span><span data-language-content="zh" lang="zh-CN">网站与工具</span></h2>
+      <ul class="page-list collection-list" role="list">
+        <li><a href="korean/"><span data-language-content="en" lang="en">Korean Study</span><span data-language-content="zh" lang="zh-CN">韩语学习</span><small><span data-language-content="en" lang="en">Fifty new words a day, with lessons, readings and audio. Works offline.</span><span data-language-content="zh" lang="zh-CN">每天 50 个新词，配课文、阅读与音频，可离线使用。</span></small></a></li>
+        <li><a href="https://yiziqianjin.org/"><span data-language-content="en" lang="en">One Character, a Thousand Gold</span><span data-language-content="zh" lang="zh-CN">一字千金</span><small><span data-language-content="en" lang="en">The whole site shows a single Chinese character. Replacing it costs twice what the last person paid.</span><span data-language-content="zh" lang="zh-CN">全网只挂一个汉字，想改就付上一位的两倍。</span></small></a></li>
+        <li><a href="https://github.com/cyj-hashtag/ThothTAS">THOTH TAS<small><span data-language-content="en" lang="en">A TAS editor and replay tool for the game THOTH, in English and Chinese.</span><span data-language-content="zh" lang="zh-CN">游戏 THOTH 的 TAS 编辑与回放工具，中英双语。</span></small></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="open-source">
+      <h2 class="section-label" id="open-source"><span data-language-content="en" lang="en">Open source</span><span data-language-content="zh" lang="zh-CN">开源贡献</span></h2>
+      <ul class="page-list collection-list" role="list">
+        <li><a href="https://github.com/ECNU-minus/course-plus/pulls?q=is%3Apr+author%3Acyj-hashtag"><span data-language-content="en" lang="en">ECNU course-plus</span><span data-language-content="zh" lang="zh-CN">华师排课 course-plus</span><small><span data-language-content="en" lang="en">Course planner for ECNU students: a timetable view for search results, and dark mode.</span><span data-language-content="zh" lang="zh-CN">华东师大排课网站：搜索结果与课表联动、夜间模式。</span></small></a></li>
+        <li><a href="https://github.com/metasequoiaime/msime/pull/9379"><span data-language-content="en" lang="en">Metasequoia IME</span><span data-language-content="zh" lang="zh-CN">水杉输入法</span><small><span data-language-content="en" lang="en">An optional romanized layout for Korean input on desktop.</span><span data-language-content="zh" lang="zh-CN">为桌面韩语输入增加可选的罗马字布局。</span></small></a></li>
+        <li><a href="https://github.com/metasequoiaime/msime-dictionary/pull/118"><span data-language-content="en" lang="en">Metasequoia IME dictionary</span><span data-language-content="zh" lang="zh-CN">水杉输入法词库</span><small><span data-language-content="en" lang="en">A mathematics terminology pack.</span><span data-language-content="zh" lang="zh-CN">新增数学专业词库。</span></small></a></li>
+        <li><a href="https://github.com/aircrushin/promptMinder/pull/66">PromptMinder<small><span data-language-content="en" lang="en">Site-wide dark mode with light, dark and system preferences.</span><span data-language-content="zh" lang="zh-CN">全站深色模式，可选浅色、深色或跟随系统。</span></small></a></li>
+      </ul>
+    </section>
+
+    <nav class="page-footer" aria-label="Back" data-label-en="Back" data-label-zh="返回"><a class="back-link" href="index.html"><span data-language-content="en" lang="en">Home</span><span data-language-content="zh" lang="zh-CN">主页</span></a></nav>
+  </main>
+</body>
 </html>

@@ -31,6 +31,9 @@
     document.querySelectorAll('[data-label-en]').forEach(element => {
       element.setAttribute('aria-label', element.getAttribute(`data-label-${language}`));
     });
+    document.querySelectorAll('img[data-alt-en]').forEach(image => {
+      image.alt = image.getAttribute(`data-alt-${language}`);
+    });
 
     const themeButton = document.querySelector('[data-theme-toggle]');
     const languageButton = document.querySelector('[data-language-toggle]');
